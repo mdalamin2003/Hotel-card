@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a8e0ff, #ffd1dc);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.booking-card{
+    width: 330px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.image{
+    width: 100%;
+    height: 180px;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.content{
+    padding: 20px;
+    background: #fff;
+}
+
+.content h3{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.meta{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.stars{
+    color: #FFD700;
+    font-size: 18px;
+}
+
+.city{
+    color: #666;
+    font-size: 16px;
+}
+
+.price{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.price span{
+    font-size: 20px;
+    color: #666;
+    font-weight: normal;
+}
+
+.book-btn{
+    width: 100%;
+    padding: 14px;
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover{
+    background: #2563eb;
+}
