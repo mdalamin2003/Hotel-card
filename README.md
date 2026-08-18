@@ -11,7 +11,7 @@ A Simple and responsive hotel booking card disigned using HTML and css.
 - CSS3
 
 ## live Demo:
-
+ https://mdalamin2003.github.io/Hotel-card/
 
 ## Screenshot:
 ![Hotel booking card](card.png)
